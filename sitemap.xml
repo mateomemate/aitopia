@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://mateomemate.github.io/aitopia/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://mateomemate.github.io/aitopia/</loc>
+</url>
+<url>
+<loc>https://mateomemate.github.io/aitopia/11-colaboracion.html</loc>
+<lastmod>2025-11-10T21:10:11-05:00</lastmod>
+<image:image>
+<image:loc>https://mateomemate.github.io/aitopia/media/posts/3/pag_11.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://mateomemate.github.io/aitopia/12-comunicacion.html</loc>
+<lastmod>2025-11-11T17:42:15-05:00</lastmod>
+<image:image>
+<image:loc>https://mateomemate.github.io/aitopia/media/posts/4/pag_12.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://mateomemate.github.io/aitopia/2-y-3-el-invierno-humano.html</loc>
+<lastmod>2025-11-12T16:16:29-05:00</lastmod>
+<image:image>
+<image:loc>https://mateomemate.github.io/aitopia/media/posts/6/pags_2_3.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://mateomemate.github.io/aitopia/guion-de-aitopia.html</loc>
+<lastmod>2025-11-10T20:04:38-05:00</lastmod>
+</url>
+<url>
+<loc>https://mateomemate.github.io/aitopia/paginas-ilustradas.html</loc>
+<lastmod>2025-11-12T16:16:55-05:00</lastmod>
+</url>
+<url>
+<loc>https://mateomemate.github.io/aitopia/que-es-aitopia.html</loc>
+<lastmod>2025-11-12T19:29:52-05:00</lastmod>
+</url>
+</urlset>
